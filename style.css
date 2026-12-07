@@ -156,8 +156,8 @@ header {
 }
 
 .hero-image {
-    width: 220px;
-    height: 258px;
+    width: 280px;
+    height: 300px;
     flex-shrink: 0;
     border: 2px solid rgba(96, 165, 250, 0.6);
     border-radius: 20px;
